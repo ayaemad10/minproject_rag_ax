@@ -1,0 +1,137 @@
+[
+  {
+    "query_id": "Q01",
+    "query": "What is the maximum mass allowed for a 3U CubeSat?",
+    "is_paraphrase": false,
+    "paraphrase_of": null,
+    "ground_truth": [
+      "DOC-001"
+    ]
+  },
+  {
+    "query_id": "Q02",
+    "query": "How heavy is a 3U CubeSat allowed to be according to the current spec?",
+    "is_paraphrase": true,
+    "paraphrase_of": "Q01",
+    "ground_truth": [
+      "DOC-001"
+    ]
+  },
+  {
+    "query_id": "Q03",
+    "query": "What power margin is required at Preliminary Design Review?",
+    "is_paraphrase": false,
+    "paraphrase_of": null,
+    "ground_truth": [
+      "DOC-004"
+    ]
+  },
+  {
+    "query_id": "Q04",
+    "query": "How much reserve should be budgeted for spacecraft power at PDR?",
+    "is_paraphrase": true,
+    "paraphrase_of": "Q03",
+    "ground_truth": [
+      "DOC-004"
+    ]
+  },
+  {
+    "query_id": "Q05",
+    "query": "At what collision probability does the team execute an avoidance maneuver?",
+    "is_paraphrase": false,
+    "paraphrase_of": null,
+    "ground_truth": [
+      "DOC-009"
+    ]
+  },
+  {
+    "query_id": "Q06",
+    "query": "What Pc threshold triggers a spacecraft to actually burn to dodge another object?",
+    "is_paraphrase": true,
+    "paraphrase_of": "Q05",
+    "ground_truth": [
+      "DOC-009"
+    ]
+  },
+  {
+    "query_id": "Q07",
+    "query": "How long after end of mission must a spacecraft reenter the atmosphere?",
+    "is_paraphrase": false,
+    "paraphrase_of": null,
+    "ground_truth": [
+      "DOC-010"
+    ]
+  },
+  {
+    "query_id": "Q08",
+    "query": "How are reaction wheels sized for the attitude control subsystem?",
+    "is_paraphrase": false,
+    "paraphrase_of": null,
+    "ground_truth": [
+      "DOC-003"
+    ]
+  },
+  {
+    "query_id": "Q09",
+    "query": "What's the process for choosing reaction wheel torque and momentum capacity?",
+    "is_paraphrase": true,
+    "paraphrase_of": "Q08",
+    "ground_truth": [
+      "DOC-003"
+    ]
+  },
+  {
+    "query_id": "Q10",
+    "query": "How is the star tracker calibrated on orbit?",
+    "is_paraphrase": false,
+    "paraphrase_of": null,
+    "ground_truth": [
+      "DOC-018"
+    ]
+  },
+  {
+    "query_id": "Q11",
+    "query": "What is the antenna handoff procedure between two ground stations?",
+    "is_paraphrase": false,
+    "paraphrase_of": null,
+    "ground_truth": [
+      "DOC-007"
+    ]
+  },
+  {
+    "query_id": "Q12",
+    "query": "What minimum link margin must the S-band downlink maintain?",
+    "is_paraphrase": false,
+    "paraphrase_of": null,
+    "ground_truth": [
+      "DOC-014"
+    ]
+  },
+  {
+    "query_id": "Q13",
+    "query": "What happens operationally when a spacecraft enters safe mode?",
+    "is_paraphrase": false,
+    "paraphrase_of": null,
+    "ground_truth": [
+      "DOC-015"
+    ]
+  },
+  {
+    "query_id": "Q14",
+    "query": "What is the FDIR philosophy for spacecraft safety-critical faults?",
+    "is_paraphrase": false,
+    "paraphrase_of": null,
+    "ground_truth": [
+      "DOC-013"
+    ]
+  },
+  {
+    "query_id": "Q15",
+    "query": "What fields are in the primary header of a telemetry packet?",
+    "is_paraphrase": false,
+    "paraphrase_of": null,
+    "ground_truth": [
+      "DOC-008"
+    ]
+  }
+]
